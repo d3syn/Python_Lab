@@ -1,5 +1,3 @@
-
-main.py
 from graphics.rectangle import area as rect_area, perimeter as rect_perimeter
 from graphics.circle import area as circle_area, perimeter as circle_perimeter
 from graphics._3D_graphics.cuboid import surface_area as cuboid_surface_area, volume as cuboid_volume
