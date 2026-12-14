@@ -108,11 +108,11 @@ See the [Cycle-4 README](Cycle-4/README.md) for details.
 
 | Expt. No. | Experiment Title | Description |
 | :--- | :--- | :--- |
-| **38** | [Read File into a List](Cycle-5/Read_File_to_List.py) | Read a text file line by line and store the lines in a list. |
-| **39** | [Copy Odd-Numbered Lines](Cycle-5/Copy_Odd_Lines.py) | Copy odd-numbered lines from one file to another. |
-| **40** | [Read CSV Rows](Cycle-5/Read_CSV_Rows.py) | Read each CSV row and display it as a list of strings. |
-| **41** | [Read Selected CSV Columns](Cycle-5/Read_CSV_Columns.py) | Prompt for column numbers and display the selected values from each row. |
-| **42** | [Write a Dictionary to CSV](Cycle-5/Dictionary_to_CSV.py) | Write user-entered key-value pairs to CSV, then read and display the file. |
+| **38** | [Read File into a List](Cycle-5/01_Read_File_to_List.py) | Read a text file line by line and store the lines in a list. |
+| **39** | [Copy Odd-Numbered Lines](Cycle-5/02_Copy_Odd_Lines.py) | Copy odd-numbered lines from one file to another. |
+| **40** | [Read CSV Rows](Cycle-5/03_Read_CSV_Rows.py) | Read each CSV row and display it as a list of strings. |
+| **41** | [Read Selected CSV Columns](Cycle-5/04_Read_CSV_Columns.py) | Prompt for column numbers and display the selected values from each row. |
+| **42** | [Write a Dictionary to CSV](Cycle-5/05_Dictionary_to_CSV.py) | Write user-entered key-value pairs to CSV, then read and display the file. |
 
 The Cycle-5 programs prompt for file paths, column numbers, or data as needed. See the [Cycle-5 README](Cycle-5/README.md) for details.
 
